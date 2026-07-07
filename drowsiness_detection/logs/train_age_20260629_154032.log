@@ -1,0 +1,16 @@
+[2026-06-29 15:40:32] [INFO    ] [train_age] Device: cpu
+[2026-06-29 15:40:32] [INFO    ] [train_age] UTKFace[train] : 18967 samples
+[2026-06-29 15:40:32] [INFO    ] [train_age] UTKFace[val] : 3556 samples
+[2026-06-29 15:40:32] [INFO    ] [train_age] UTKFace[test] : 1185 samples
+[2026-06-29 15:40:32] [INFO    ] [train_age] Starting age training for 10 epochs
+[2026-06-29 15:50:49] [INFO    ] [train_age] Epoch   1/10 | Train  loss=205.50  MAE=9.97 | Val    loss=95.09  MAE=7.49  RMSE=9.75  R²=0.761 | 616.9s
+[2026-06-29 16:00:07] [INFO    ] [train_age] Epoch   2/10 | Train  loss=94.73  MAE=7.02 | Val    loss=81.82  MAE=6.56  RMSE=9.05  R²=0.795 | 557.9s
+[2026-06-29 16:09:19] [INFO    ] [train_age] Epoch   3/10 | Train  loss=82.67  MAE=6.52 | Val    loss=61.14  MAE=5.58  RMSE=7.82  R²=0.847 | 551.7s
+[2026-06-29 16:18:32] [INFO    ] [train_age] Epoch   4/10 | Train  loss=76.88  MAE=6.29 | Val    loss=64.59  MAE=5.76  RMSE=8.04  R²=0.838 | 553.1s
+[2026-06-29 16:27:47] [INFO    ] [train_age] Epoch   5/10 | Train  loss=71.01  MAE=6.06 | Val    loss=61.85  MAE=5.68  RMSE=7.86  R²=0.845 | 555.0s
+[2026-06-29 16:37:02] [INFO    ] [train_age] Epoch   6/10 | Train  loss=71.01  MAE=6.01 | Val    loss=63.52  MAE=5.51  RMSE=7.97  R²=0.841 | 554.6s
+[2026-06-29 16:46:18] [INFO    ] [train_age] Epoch   7/10 | Train  loss=66.54  MAE=5.80 | Val    loss=77.89  MAE=6.16  RMSE=8.83  R²=0.805 | 556.4s
+[2026-06-29 17:24:01] [INFO    ] [train_age] Epoch   8/10 | Train  loss=62.30  MAE=5.68 | Val    loss=63.99  MAE=5.51  RMSE=8.00  R²=0.839 | 2262.9s
+[2026-06-29 17:30:15] [INFO    ] [train_age] Epoch   9/10 | Train  loss=61.47  MAE=5.58 | Val    loss=84.66  MAE=6.57  RMSE=9.20  R²=0.788 | 373.7s
+[2026-06-29 17:36:30] [INFO    ] [train_age] Epoch  10/10 | Train  loss=60.84  MAE=5.57 | Val    loss=55.71  MAE=5.34  RMSE=7.46  R²=0.860 | 375.0s
+[2026-06-29 17:36:30] [INFO    ] [train_age] Loading best checkpoint for test evaluation …

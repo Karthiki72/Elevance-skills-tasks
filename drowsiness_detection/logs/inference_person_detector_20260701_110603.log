@@ -1,0 +1,1 @@
+[2026-07-01 11:08:34] [INFO    ] [inference.person_detector] PersonDetector | model=yolov8n.pt | device=cpu | conf=0.4 | iou=0.45

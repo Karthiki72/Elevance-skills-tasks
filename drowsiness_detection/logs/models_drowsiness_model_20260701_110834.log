@@ -1,0 +1,2 @@
+[2026-07-01 11:08:34] [INFO    ] [models.drowsiness_model] DrowsinessClassifier | backbone=mobilenet_v3_small | in_features=576 | classes=2
+[2026-07-01 11:08:34] [INFO    ] [models.drowsiness_model] DrowsinessClassifier loaded from checkpoints/drowsiness_best.pth

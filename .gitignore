@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# Models
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Datasets (optional)
+dataset/
+datasets/

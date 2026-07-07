@@ -1,0 +1,5 @@
+[2026-06-29 15:33:56] [INFO    ] [train_age] Device: cpu
+[2026-06-29 15:33:56] [INFO    ] [train_age] UTKFace[train] : 18967 samples
+[2026-06-29 15:33:56] [INFO    ] [train_age] UTKFace[val] : 3556 samples
+[2026-06-29 15:33:56] [INFO    ] [train_age] UTKFace[test] : 1185 samples
+[2026-06-29 15:33:56] [INFO    ] [train_age] Starting age training for 60 epochs

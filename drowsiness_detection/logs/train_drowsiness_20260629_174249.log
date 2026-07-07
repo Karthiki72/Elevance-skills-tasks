@@ -1,0 +1,22 @@
+[2026-06-29 17:42:49] [INFO    ] [train_drowsiness] Device: cpu
+[2026-06-29 17:42:50] [INFO    ] [train_drowsiness] Dataset[train] : 42480 samples
+[2026-06-29 17:42:51] [INFO    ] [train_drowsiness] Dataset[val] : 7965 samples
+[2026-06-29 17:42:51] [INFO    ] [train_drowsiness] Dataset[test] : 2655 samples
+[2026-06-29 17:42:51] [INFO    ] [train_drowsiness] Starting training for 15 epochs
+[2026-06-29 17:57:50] [INFO    ] [train_drowsiness] Epoch   1/15 | Train  loss=0.2451  acc=0.9723 | Val    loss=0.1995  acc=0.9999 | LR=1.00e-03 | 899.0s
+[2026-06-29 18:12:18] [INFO    ] [train_drowsiness] Epoch   2/15 | Train  loss=0.2092  acc=0.9954 | Val    loss=0.1996  acc=0.9996 | LR=1.00e-03 | 867.9s
+[2026-06-29 18:26:33] [INFO    ] [train_drowsiness] Epoch   3/15 | Train  loss=0.2046  acc=0.9977 | Val    loss=0.2030  acc=0.9984 | LR=1.00e-03 | 855.5s
+[2026-06-29 18:40:30] [INFO    ] [train_drowsiness] Epoch   4/15 | Train  loss=0.2064  acc=0.9965 | Val    loss=0.1989  acc=1.0000 | LR=1.00e-03 | 836.7s
+[2026-06-29 18:53:49] [INFO    ] [train_drowsiness] Epoch   5/15 | Train  loss=0.2033  acc=0.9981 | Val    loss=0.2044  acc=0.9962 | LR=1.00e-03 | 799.3s
+[2026-06-29 19:07:34] [INFO    ] [train_drowsiness] Epoch   6/15 | Train  loss=0.2034  acc=0.9981 | Val    loss=0.2014  acc=0.9992 | LR=1.00e-03 | 824.6s
+[2026-06-29 19:20:14] [INFO    ] [train_drowsiness] Epoch   7/15 | Train  loss=0.2050  acc=0.9972 | Val    loss=0.1998  acc=0.9999 | LR=1.00e-03 | 760.2s
+[2026-06-29 19:32:57] [INFO    ] [train_drowsiness] Epoch   8/15 | Train  loss=0.2027  acc=0.9985 | Val    loss=0.1989  acc=0.9997 | LR=1.00e-03 | 763.4s
+[2026-06-29 19:45:50] [INFO    ] [train_drowsiness] Epoch   9/15 | Train  loss=0.2012  acc=0.9992 | Val    loss=0.1987  acc=1.0000 | LR=1.00e-03 | 773.1s
+[2026-06-29 19:58:46] [INFO    ] [train_drowsiness] Epoch  10/15 | Train  loss=0.2027  acc=0.9985 | Val    loss=0.1997  acc=0.9999 | LR=5.00e-04 | 775.2s
+[2026-06-29 20:11:25] [INFO    ] [train_drowsiness] Epoch  11/15 | Train  loss=0.2003  acc=0.9996 | Val    loss=0.1986  acc=1.0000 | LR=5.00e-04 | 758.9s
+[2026-06-29 20:24:05] [INFO    ] [train_drowsiness] Epoch  12/15 | Train  loss=0.2003  acc=0.9995 | Val    loss=0.1986  acc=1.0000 | LR=5.00e-04 | 760.6s
+[2026-06-29 20:36:58] [INFO    ] [train_drowsiness] Epoch  13/15 | Train  loss=0.2003  acc=0.9996 | Val    loss=0.1987  acc=1.0000 | LR=5.00e-04 | 772.8s
+[2026-06-29 20:49:50] [INFO    ] [train_drowsiness] Epoch  14/15 | Train  loss=0.2000  acc=0.9996 | Val    loss=0.1988  acc=1.0000 | LR=5.00e-04 | 772.0s
+[2026-06-29 21:02:44] [INFO    ] [train_drowsiness] Epoch  15/15 | Train  loss=0.1999  acc=0.9997 | Val    loss=0.1986  acc=1.0000 | LR=5.00e-04 | 773.5s
+[2026-06-29 21:02:44] [INFO    ] [train_drowsiness] Loading best checkpoint for test evaluation …
+[2026-06-29 21:03:24] [INFO    ] [train_drowsiness] Test  loss=0.1989  acc=1.0000

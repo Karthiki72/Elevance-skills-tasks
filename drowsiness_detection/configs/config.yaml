@@ -1,0 +1,67 @@
+# configs/config.yaml  —  Central configuration for all modules
+
+
+# ── Paths 
+paths:
+  drowsiness_data:   "datasets/drowsiness"
+  age_data:          "datasets/age/UTKFace"
+  checkpoints:       "checkpoints"
+  logs:              "logs"
+  outputs:           "outputs"
+  face_proto:        "models/face_detector/deploy.prototxt"
+  face_model:        "models/face_detector/res10_300x300_ssd_iter_140000.caffemodel"
+
+# ── Drowsiness Classifier 
+drowsiness:
+  classes:           ["Awake", "Sleeping"]
+  num_classes:       2
+  img_size:          [224, 224]
+  batch_size:        64
+  epochs:            15
+  lr:                0.001
+  weight_decay:      0.0001
+  scheduler_step:    10
+  scheduler_gamma:   0.5
+  val_split:         0.15
+  test_split:        0.05
+  backbone:          "mobilenet_v3_small"   # or resnet18
+  checkpoint:        "checkpoints/drowsiness_best.pth"
+
+# ── Age Predictor 
+age:
+  img_size:          [224, 224]
+  batch_size:        64
+  epochs:            10
+  lr:                0.001
+  weight_decay:      0.0001
+  scheduler_step:    15
+  scheduler_gamma:   0.5
+  val_split:         0.15
+  test_split:        0.05
+  backbone:          "mobilenet_v3_small"
+  checkpoint:        "checkpoints/age_best.pth"
+  max_age:           116                    # UTKFace max labelled age
+
+# ── Person Detector (YOLO) 
+person_detector:
+  model:             "yolov8n.pt"           # auto-downloaded by ultralytics
+  conf_threshold:    0.40
+  iou_threshold:     0.45
+  person_class_id:   0                      # COCO class 0 = person
+
+# ── Face Detector 
+face_detector:
+  conf_threshold:    0.5
+  expand_ratio:      0.20                   # expand crop for context
+
+# ── Inference Pipeline 
+pipeline:
+  device:            "auto"                 # "auto" | "cpu" | "cuda" | "mps"
+
+# ── GUI 
+gui:
+  window_title:      "Multi-Person Drowsiness Detection System"
+  webcam_index:      0
+  preview_width:     640
+  preview_height:    480
+  alert_cooldown_s:  5                      # seconds between popup alerts
